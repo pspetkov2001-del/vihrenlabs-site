@@ -77,26 +77,11 @@ export const products: Product[] = [
         a: '10 modules spanning the product master-data lifecycle - data model and governance, data quality engineering, architecture, MDM operations and value realization - each with a workbook, plus 6 visual one-pagers, an editable maturity heatmap, and a 25-50 page capstone you complete against your own organization.',
       },
     ],
-    next: 'Master Data Excellence - Customer & Business Partner',
   },
-  {
-    line: 'master-data', tier: 'course',
-    tag: 'Course · 10 modules',
-    name: 'Master Data Excellence - Customer & Business Partner',
-    sub: '10 module playbooks · 8 operator templates (Customer Data Dictionary, RACI, KPI library, match-merge rulebook, consent register, onboarding SOP, governance charter, workflow templates) · 6 visual one-pagers · capstone. The customer master as the system-of-record under your CRM and ERP - Business Partner model, match-merge and survivorship, consent and lawful erasure, Customer-360.',
-    price: '$499', team: '$999',
-    url: 'https://vihrenlabs.gumroad.com/l/sshhgb',
-    next: 'Master Data Excellence - Product & SKU Management',
-    faq: [
-      {
-        q: 'What does the Customer Master Data course cover?',
-        a: '10 modules on the enterprise customer master - the system-of-record under CRM and ERP, not CRM list hygiene: Business Partner model and roles, lifecycle to lawful erasure, governance and consent, match-merge with survivorship, architecture, operations, and value realization. Ships as 10 module playbooks plus 8 ready-to-use operator templates (data dictionary, RACI, KPI library, match-merge rulebook, consent register, onboarding SOP, governance charter, workflow templates), 6 visual one-pagers, and a capstone you build against your own organization.',
-      },
-    ],
-  },
-  // Master Data Excellence - Vendor & Supplier Master (Course 04, Gumroad zpdoyp)
-  // retired 2026-12-08 (founder: "B, retire 9"): unpublished on Gumroad, its
-  // product page 301s to /lines/master-data (vercel.json).
+  // Master Data Excellence - Customer & Business Partner (Course 03, Gumroad
+  // sshhgb) and - Vendor & Supplier Master (Course 04, Gumroad zpdoyp) retired
+  // 2026-12-08 (founder: "B, retire 9", then "Retire all three"): unpublished on
+  // Gumroad, their product pages 301 to /lines/master-data (vercel.json).
   {
     line: 'ssc-gbs', tier: 'course',
     tag: 'Course · 10 modules',
@@ -165,11 +150,11 @@ export const products: Product[] = [
     line: 'ai-governance', tier: 'toolkit',
     tag: 'Handbook + Excel',
     name: 'AI Center of Excellence Handbook',
-    sub: 'Stand up an AI CoE and run the agent lifecycle end to end - org, governance, reference architecture, the 10-gate delivery lifecycle, RACI, metrics, maturity - with 3 worked use cases + a 9-tab tracking workbook. ~80-page handbook.',
+    sub: 'Stand up an AI CoE and run the agent lifecycle end to end - org, governance, reference architecture, the 10-gate delivery lifecycle, RACI, metrics, maturity - with 3 worked use cases + a 9-tab tracking workbook. 25-page handbook.',
     price: '$199', team: '$399',
     url: 'https://vihrenlabs.gumroad.com/l/mmkqsg',
     lastUpdated: '2026-06-06',
-    changelog: 'Expanded to the ~80-page handbook + 9-tab workbook, with three end-to-end worked use cases.',
+    changelog: 'Expanded to the 25-page handbook + 9-tab workbook, with three end-to-end worked use cases.',
     faq: [
       {
         q: 'What does the AI Center of Excellence Handbook cover?',

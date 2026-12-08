@@ -185,6 +185,16 @@
       "source": "/products/master-data-excellence-vendor-and-supplier-master/",
       "destination": "/lines/master-data",
       "permanent": true
+    },
+    {
+      "source": "/products/master-data-excellence-customer-and-business-partner",
+      "destination": "/lines/master-data",
+      "permanent": true
+    },
+    {
+      "source": "/products/master-data-excellence-customer-and-business-partner/",
+      "destination": "/lines/master-data",
+      "permanent": true
     }
   ]
 }
