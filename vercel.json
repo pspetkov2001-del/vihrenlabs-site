@@ -175,6 +175,16 @@
       "source": "/products/vendor-side-it-procurement-the-playbook/",
       "destination": "/products",
       "permanent": true
+    },
+    {
+      "source": "/products/master-data-excellence-vendor-and-supplier-master",
+      "destination": "/lines/master-data",
+      "permanent": true
+    },
+    {
+      "source": "/products/master-data-excellence-vendor-and-supplier-master/",
+      "destination": "/lines/master-data",
+      "permanent": true
     }
   ]
 }

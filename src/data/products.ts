@@ -86,7 +86,7 @@ export const products: Product[] = [
     sub: '10 module playbooks · 8 operator templates (Customer Data Dictionary, RACI, KPI library, match-merge rulebook, consent register, onboarding SOP, governance charter, workflow templates) · 6 visual one-pagers · capstone. The customer master as the system-of-record under your CRM and ERP - Business Partner model, match-merge and survivorship, consent and lawful erasure, Customer-360.',
     price: '$499', team: '$999',
     url: 'https://vihrenlabs.gumroad.com/l/sshhgb',
-    next: 'Master Data Excellence - Vendor & Supplier Master',
+    next: 'Master Data Excellence - Product & SKU Management',
     faq: [
       {
         q: 'What does the Customer Master Data course cover?',
@@ -94,21 +94,9 @@ export const products: Product[] = [
       },
     ],
   },
-  {
-    line: 'master-data', tier: 'course',
-    tag: 'Course · 10 modules',
-    name: 'Master Data Excellence - Vendor & Supplier Master',
-    sub: '10 module playbooks · 8 operator templates (Vendor Data Dictionary, RACI with segregation of duties, KPI library, DQ scorecard + screening gate, onboarding SOP, bank-detail change SOP, governance + SoD charter, workflows) · 6 visual one-pagers · capstone. The vendor master as a financial-control surface - bank integrity, segregation of duties, sanctions screening, dedup.',
-    price: '$499', team: '$999',
-    url: 'https://vihrenlabs.gumroad.com/l/zpdoyp',
-    next: 'Master Data Excellence - Product & SKU Management',
-    faq: [
-      {
-        q: 'What does the Vendor Master Data course cover?',
-        a: '10 modules treating the vendor master as a financial-control and risk surface - bank-detail integrity, segregation of duties (create ≠ approve ≠ pay), sanctions/PEP screening, and duplicate prevention as first-class topics. Ships as 10 module playbooks plus 8 operator templates (data dictionary, RACI with SoD, KPI library, DQ scorecard + screening gate, onboarding SOP, the bank-detail change SOP with out-of-band callback verification, governance + SoD charter, workflow templates), 6 visual one-pagers, and a capstone.',
-      },
-    ],
-  },
+  // Master Data Excellence - Vendor & Supplier Master (Course 04, Gumroad zpdoyp)
+  // retired 2026-12-08 (founder: "B, retire 9"): unpublished on Gumroad, its
+  // product page 301s to /lines/master-data (vercel.json).
   {
     line: 'ssc-gbs', tier: 'course',
     tag: 'Course · 10 modules',
