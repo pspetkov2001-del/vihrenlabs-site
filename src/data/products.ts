@@ -69,7 +69,7 @@ export const products: Product[] = [
     tag: 'Course · 10 modules',
     name: 'Master Data Excellence - Product & SKU Management',
     sub: '10 modules · 10 workbooks · 6 visual one-pagers · editable maturity heatmap · 25-50 page capstone. The full operator curriculum for product master data - from data model and lifecycle to governance, DQ, architecture, operations and value realization.',
-    price: '$499', team: '$999',
+    price: '$499', team: '', // no team option on Gumroad (checked 2026-12-08)
     url: 'https://vihrenlabs.gumroad.com/l/ijyliz',
     faq: [
       {
@@ -227,7 +227,7 @@ export const products: Product[] = [
     tag: 'Operator pack',
     name: 'Master Data Operator\'s Pack',
     sub: 'Audit workbook + maturity assessment + governance playbook - the full master-data operating toolkit, bundled.',
-    price: '$179', team: '$299',
+    price: '$179', team: '', // no team option on Gumroad (checked 2026-12-08)
     url: 'https://vihrenlabs.gumroad.com/l/oocvu',
   },
 
@@ -333,7 +333,7 @@ export const products: Product[] = [
     tag: 'Operator pack',
     name: 'Transformation Operator\'s Pack',
     sub: 'The whole Transformation line in one purchase - transition delivery, the ERP modernisation business case, process automation, org change, PMO, target operating model and cloud migration. Seven toolkits, $673 bought separately.',
-    price: '$399', team: '$799',
+    price: '$399', team: '', // no team option on Gumroad (checked 2026-12-08)
     url: 'https://vihrenlabs.gumroad.com/l/setial',
     next: "The Transition Operator's Course - SSC, GBS & BPO Transitions",
   },
