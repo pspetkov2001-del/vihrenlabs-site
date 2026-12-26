@@ -42,7 +42,7 @@ faq:
     a: "No. It's an operator's readiness check, and it's deliberately tool-agnostic - it does not recommend or rank any AI vendor, and it makes no revenue or savings claims. It tells you whether your data and process can carry an agent and, if not, what to fix first."
 ctaUrl: "https://vihrenlabs.gumroad.com/l/rmkje"
 ctaLabel: "Get the free assessment (PDF)"
-ctaSub: "Run it on your own org: the free AI-Ready Operations Assessment - the five-layer maturity model plus this readiness check as a PDF. (When you're ready, Assessment Pro adds 18 checks across the five dimensions, field-level scoring, and a GO / FIX-FIRST / NOT-READY verdict with a fix-first plan and a worked example.)"
+ctaSub: "Run it on your own org: the free AI-Ready Operations Assessment - the five-layer maturity model plus this readiness check as a PDF. (When you're ready, Assessment Pro adds 18 checks across the five dimensions, a field-by-field count, and a GO / FIX-FIRST / NOT-READY verdict with a fix-first plan and a worked example.)"
 ---
 
 ## An agent amplifies whatever your data already is
