@@ -182,11 +182,11 @@ export const products: Product[] = [
     line: 'ai-governance', tier: 'toolkit',
     tag: 'Assessment + Handbook',
     name: 'AI-Ready Operations Assessment Pro',
-    sub: 'The complete, paid tier of the AI-Ready Operations Assessment (the free version covers the five-layer maturity model + a core readiness check). Score whether your data and process can carry an AI revenue or triage agent - 18 checks across 5 dimensions (identity, completeness, consistency, governance, process) returning a GO / FIX-FIRST / NOT-READY verdict, with a fix-first plan. Excel assessment + 15-page handbook + worked example + go/no-go brief.',
+    sub: 'The complete, paid tier of the AI-Ready Operations Assessment (the free version covers the five-layer maturity model + a core readiness check). Score whether your data and process can carry an AI revenue or triage agent - 18 checks across 5 dimensions (identity, completeness, consistency, governance, process) returning a GO / FIX-FIRST / NOT-READY verdict, with a fix-first plan. Two Excel workbooks (blank, and filled in as an example) + 16-page handbook + worked example + go/no-go brief.',
     price: '$149', team: '$299',
     url: 'https://vihrenlabs.gumroad.com/l/jrjbvp',
-    lastUpdated: '2026-06-07',
-    changelog: 'The Readiness Playbook expanded to a 15-page handbook - a 0–4 scoring rubric, two worked examples end to end, per-dimension remediation, autonomy calibration, a go-live runbook, and monitoring readiness over time. (Workbook also adds a re-score cadence + target.)',
+    lastUpdated: '2026-12-26',
+    changelog: 'Version 2: eight of the 18 answers now come from counts you type, with the counting steps included. A high score needs written evidence. The fix list and the brief fill in from your answers, and there is a filled example workbook. The handbook is now 16 pages.',
     faq: [
       {
         q: 'Should I run this before deploying an AI agent on sales, support or operations?',
