@@ -1,6 +1,6 @@
 ---
 title: "Governance, not agents: the operating model most AI programs skip"
-description: "Most AI agent projects don't fail on the model - they fail on the operating model: no decision rights, no use-case gate, broken data, runaway cost, no owner after launch. Why the first question isn't 'which agent should we buy' but 'who owns this, and how do we decide', and what an AI Center of Excellence actually is - a thin function with a charter, a GO / PILOT / PARK gate, eval standards, a risk register, and run-and-maintain ownership across the agent lifecycle."
+description: "Most AI agent projects don't fail on the model - they fail on the operating model: no decision rights, no use-case gate, broken data, runaway cost, no owner after launch. Why the first question isn't 'which agent should we buy' but 'who owns this, and how do we decide', and what an AI Center of Excellence actually is - a thin function with a charter, a GO / PILOT / FIX-FIRST / PARK gate, eval standards, a risk register, and run-and-maintain ownership across the agent lifecycle."
 seoTitle: "Governance, not agents"
 seoDescription: "Most AI agent projects don't fail on the model - they fail on the operating model: no decision rights, no use-case gate, broken data, runaway cost."
 date: "2026-06-06"
@@ -44,7 +44,7 @@ That is not a committee. It is a function - small, deliberately thin - that most
 A working AI CoE is not a gate that says no. It is the operating model that lets the organisation say *yes, safely, repeatedly*:
 
 - **A charter and decision rights** - what the function owns, what it delegates, who is accountable when an agent is wrong.
-- **A use-case gate** - a repeatable scorecard that sorts candidates into GO / PILOT / PARK on task structure, data readiness, value, risk, and effort, so the programme spends its capacity on the few candidates that will hold.
+- **A use-case gate** - a repeatable scorecard that sorts candidates into GO / PILOT / FIX-FIRST / PARK on task structure, data readiness, value, risk, and effort, so the programme spends its capacity on the few candidates that will hold.
 - **Quality and evaluation standards** - a definition of done for an agent: acceptance thresholds, an eval harness, a security and red-team review before anything touches a real decision.
 - **A risk register and tiers** - low / medium / high-autonomy classification, with the controls and human-in-the-loop requirements that each tier demands. (This is also where regulatory obligations land operationally - but that is documentation discipline the function owns, not a reason to route every decision through legal.)
 - **Run-and-maintain ownership** - named owners, monitoring, a retirement criterion. An agent is a system in production, not a project that ends at launch.
@@ -55,7 +55,7 @@ Wrap those around a delivery lifecycle - intake, candidate selection, design, bu
 
 There is a failure mode on the other side, and it is just as fatal: the CoE that becomes a bottleneck. The people who route around a board like that are almost never reckless - they are trying to hit a date that nobody moved. A function that reviews everything, approves nothing, and turns into a compliance ritual will get routed around - shadow AI appears, and you are worse off than before, because now the risk is invisible. A gate everybody works around has not reduced risk, only your view of it.
 
-Good governance is fast and decisive. The use-case gate returns a verdict with a reason: GO, or PILOT with these guardrails, or PARK because the data is not ready and here is the one thing to fix first. A clear *no* with a reason is enablement. A slow *maybe* is theatre. The difference between the two is whether the function is designed to move at the speed of the work or to protect itself.
+Good governance is fast and decisive. The use-case gate returns a verdict with a reason: GO, or PILOT with these guardrails, or FIX-FIRST because the data is not ready and here is the one thing to fix, or PARK because the case is too weak to build. A clear *no* with a reason is enablement. A slow *maybe* is theatre. The difference between the two is whether the function is designed to move at the speed of the work or to protect itself.
 
 ## The boring work comes first
 
@@ -67,4 +67,4 @@ If you cannot answer that yet, that is not a reason to wait. It is the thing to 
 
 ---
 
-*This is the argument behind the [AI Center of Excellence Handbook](/products/ai-center-of-excellence-handbook) - the operating model for standing up and running the function - and the [AI Agent Use-Case Selection &amp; Feasibility Scorecard](/products/ai-agent-use-case-selection-and-feasibility-scorecard), the GO / PILOT / PARK gate itself. Both are part of the [AI Adoption &amp; Governance Operator's Pack](/products/ai-adoption-and-governance-operators-pack), which bundles the handbook with the four tools that work at each gate. Operator-grade, platform-neutral, one-time purchase. Questions? [hello@vihrenlabs.com](mailto:hello@vihrenlabs.com).*
+*This is the argument behind the [AI Center of Excellence Handbook](/products/ai-center-of-excellence-handbook) - the operating model for standing up and running the function - and the [AI Agent Use-Case Selection &amp; Feasibility Scorecard](/products/ai-agent-use-case-selection-and-feasibility-scorecard), the GO / PILOT / FIX-FIRST / PARK gate itself. Both are part of the [AI Adoption &amp; Governance Operator's Pack](/products/ai-adoption-and-governance-operators-pack), which bundles the handbook with the four tools that work at each gate. Operator-grade, platform-neutral, one-time purchase. Questions? [hello@vihrenlabs.com](mailto:hello@vihrenlabs.com).*
