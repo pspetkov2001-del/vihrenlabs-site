@@ -166,11 +166,11 @@ export const products: Product[] = [
     line: 'ai-governance', tier: 'toolkit',
     tag: 'Excel + guide',
     name: 'AI Agent Use-Case Selection & Feasibility Scorecard',
-    sub: 'Decide which use cases are good, feasible candidates for an AI agent before you build - score 6 weighted criteria, gate on data and risk, get a GO / PILOT / PARK verdict. 4-tab Excel + guide.',
+    sub: 'Decide which use cases are good, feasible candidates for an AI agent before you build - score 6 weighted criteria, gate on data and risk, get a GO / PILOT / FIX-FIRST / PARK verdict. 4-tab Excel + guide.',
     price: '$49', team: '$99',
     url: 'https://vihrenlabs.gumroad.com/l/hjtvm',
     lastUpdated: '2026-06-06',
-    changelog: 'New SKU - 6-criteria weighted scorecard with the data/risk blocker rule and a GO / PILOT / PARK verdict.',
+    changelog: 'New SKU - 6-criteria weighted scorecard with the data/risk blocker rule and a GO / PILOT / FIX-FIRST / PARK verdict.',
     faq: [
       {
         q: 'How do I choose which processes are good candidates for an AI agent?',
