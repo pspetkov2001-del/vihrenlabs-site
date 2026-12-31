@@ -1,4 +1,6 @@
 ---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { products, lineBySlug, productSlug, buildProductFaq, ladderNext } from '../../data/products';
@@ -15,6 +17,13 @@ const { product } = Astro.props;
 const line = lineBySlug[product.line];
 const slug = productSlug(product.name);
 const canonical = `https://www.vihrenlabs.com/products/${slug}`;
+// Product cover: the same 1200x1200 image as the first cover on the Gumroad listing,
+// saved as public/product-covers/<slug>.webp. Google requires `image` on Product data,
+// so a product without its cover fails the build instead of shipping a broken image.
+const coverPath = `/product-covers/${slug}.webp`;
+if (!existsSync(join(process.cwd(), 'public', coverPath))) {
+  throw new Error(`Missing product cover: public${coverPath}`);
+}
 // Plausible custom-event outbound tracking for the Gumroad buy link (measurement
 // instrumentation - see docs/SURFACES.md). Base.astro loads the plain script.js
 // (no "outbound-links" extension), so the manual plausible() custom-event API is
@@ -50,6 +59,7 @@ const productSchema = {
   '@type': 'Product',
   name: product.name,
   description: product.sub,
+  image: [`https://www.vihrenlabs.com${coverPath}`],
   category: line?.title ?? 'Enterprise IT',
   brand: { '@type': 'Brand', name: 'Vihren Labs' },
   url: canonical,
@@ -88,7 +98,8 @@ const faqJsonLd = faqSchema(faqs);
            style="background: radial-gradient(ellipse at center, rgba(30, 61, 89,0.45) 0%, rgba(8, 14, 20,0) 70%);"></div>
     </div>
 
-    <div class="relative max-w-3xl mx-auto">
+    <div class="relative max-w-3xl lg:max-w-5xl mx-auto lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-14 lg:items-center">
+      <div>
       <!-- Breadcrumb -->
       <nav class="flex items-center gap-2 mb-8 font-mono text-[11px] tracking-wider uppercase text-white/30">
         <a href="/products" class="hover:text-[#E67E22] transition-colors">Products</a>
@@ -123,6 +134,11 @@ const faqJsonLd = faqSchema(faqs);
       {product.lastUpdated && (
         <p class="text-white/30 text-xs mt-2 font-mono">Last updated {product.lastUpdated}{product.changelog ? ` - ${product.changelog}` : ''}</p>
       )}
+      </div>
+
+      <!-- Cover: below the buy button on small screens, beside the text on large ones -->
+      <img src={coverPath} alt={`Cover of ${product.name}`} width="1200" height="1200" decoding="async"
+           class="block w-full max-w-sm lg:max-w-none h-auto mt-12 lg:mt-0 rounded-2xl border border-white/10" />
     </div>
   </section>
 
